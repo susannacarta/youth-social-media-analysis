@@ -2,7 +2,7 @@
 
 This project examines how adolescents' motivations for using social media are associated with positive and negative experiences on these platforms. It uses Flash Eurobarometer 579, a survey of 26,297 adolescents aged 13–18 across the 27 EU Member States.
 
-📄 **Research brief:** [Read the research brief (PDF)](research brief_Susanna Carta.pdf)
+📄 **Research brief:** [Read the research brief (PDF)](research-brief.pdf)
 
 ## Research question
 
